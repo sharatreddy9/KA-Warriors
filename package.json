@@ -1,0 +1,12 @@
+{
+  "name": "ghost-paper",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Ghost Paper — React, Node.js, Express, and MongoDB application",
+  "scripts": {
+    "server": "npm --prefix server start",
+    "server:dev": "npm --prefix server run dev",
+    "client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build"
+  }
+}
