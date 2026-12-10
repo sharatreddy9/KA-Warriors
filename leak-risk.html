@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>GHOST PAPER | AI Leak Risk Detector</title>
+
+  <link rel="stylesheet" href="leak-risk.css">
+</head>
+
+<body>
+
+<div class="risk-container">
+
+  <header class="risk-header">
+
+    <div>
+      <p class="eyebrow">GHOST PAPER • SECURITY INTELLIGENCE</p>
+      <h1>AI Leak Risk Detector</h1>
+      <p class="subtitle">
+        Monitor suspicious examination security activities.
+      </p>
+    </div>
+
+    <a href="index.html" class="back-button">
+      ← Dashboard
+    </a>
+
+  </header>
+
+  <section class="risk-intro">
+    <h2>Examination Security Monitoring</h2>
+    <p>
+      Analyze security activity and identify unusual
+      access patterns that may require investigation.
+    </p>
+    <span class="demo-label">SIMULATED DEMO ENVIRONMENT</span>
+  </section>
+
+  <section class="stats-grid">
+
+    <div class="stat-card">
+      <p>Security Events</p>
+      <h2 id="total-events">0</h2>
+    </div>
+
+    <div class="stat-card">
+      <p>Suspicious Events</p>
+      <h2 id="suspicious-events">0</h2>
+    </div>
+
+    <div class="stat-card">
+      <p>High Risk Alerts</p>
+      <h2 id="high-alerts">0</h2>
+    </div>
+
+  </section>
+
+  <section class="analysis-card">
+
+    <h2>Risk Analysis</h2>
+
+    <p class="subtitle">
+      Run the detector to analyze simulated security events.
+    </p>
+
+    <div class="score-area">
+
+      <div>
+        <p>Overall Risk Score</p>
+        <h1 id="risk-score">--/100</h1>
+      </div>
+
+      <span id="risk-level" class="risk-badge">
+        NOT ANALYZED
+      </span>
+
+    </div>
+
+    <div class="progress-track">
+      <div id="risk-progress"></div>
+    </div>
+
+    <p id="risk-description">
+      No analysis has been performed yet.
+    </p>
+
+    <button id="analyze-button">
+      Run Risk Analysis →
+    </button>
+
+  </section>
+
+  <section class="events-card">
+
+    <h2>Security Event Analysis</h2>
+
+    <div id="event-results">
+      <p class="empty-message">
+        Click Run Risk Analysis to view detected events.
+      </p>
+    </div>
+
+  </section>
+
+<section class="events-card">
+
+<section class="events-card">
+    <h2>Risk Trend Chart</h2>
+    <p class="subtitle">Track risk score changes across previous analyses.</p>
+
+    <div class="chart-container">
+        <canvas id="risk-trend-chart"></canvas>
+    </div>
+</section>
+
+    <h2>Risk Analysis History</h2>
+    <p class="subtitle">Previous security analysis results</p>
+
+    <div id="risk-history">
+        <p class="empty-message">
+            No analysis history available yet.
+        </p>
+    </div>
+</section>
+
+  <section class="recommendation-card">
+
+    <h2>Security Recommendations</h2>
+
+    <div id="recommendations">
+      <p>Recommendations will appear after analysis.</p>
+    </div>
+
+  </section>
+
+  <footer>
+    GHOST PAPER © 2026 • AI SECURITY DEMO
+  </footer>
+
+</div>
+
+<script src="leak-risk.js"></script>
+
+</body>
+</html>

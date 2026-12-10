@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tamper-Evident Audit Trail</title>
+    <link rel="stylesheet" href="tamper-audit.css">
+</head>
+<body>
+
+<div class="audit-container">
+
+    <header class="audit-header">
+        <div>
+            <p class="eyebrow">EXAM SECURITY • INTEGRITY MONITOR</p>
+            <h1>Tamper-Evident Audit Trail</h1>
+            <p>Track activities and verify examination security records.</p>
+        </div>
+
+        <a href="index.html" class="back-button">← Dashboard</a>
+    </header>
+
+    <section class="intro-card">
+        <h2>Audit & Integrity Monitoring</h2>
+        <p>Review recorded activities and check whether audit records have been modified.</p>
+        <span class="demo-label">SIMULATED DEMO ENVIRONMENT</span>
+    </section>
+
+    <section class="audit-stats">
+        <div class="stat-card">
+            <p>Total Records</p>
+            <h2 id="total-records">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <p>Verified Records</p>
+            <h2 id="verified-records">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <p>Integrity Issues</p>
+            <h2 id="integrity-issues">0</h2>
+        </div>
+    </section>
+
+    <section class="audit-card">
+        <h2>Add Audit Record</h2>
+        <p class="subtitle">Record an examination security activity.</p>
+
+        <form id="audit-form">
+
+            <label for="actor-name">Performed By</label>
+            <input type="text" id="actor-name"
+                placeholder="Enter user name" required>
+
+            <label for="activity-type">Activity Type</label>
+            <select id="activity-type" required>
+                <option value="Paper Created">Paper Created</option>
+                <option value="Paper Accessed">Paper Accessed</option>
+                <option value="Paper Approved">Paper Approved</option>
+                <option value="User Login">User Login</option>
+                <option value="Access Restricted">Access Restricted</option>
+            </select>
+
+            <label for="activity-description">Activity Description</label>
+            <textarea id="activity-description"
+                placeholder="Describe the activity..." required></textarea>
+
+            <button type="submit">+ Add Audit Record</button>
+
+        </form>
+    </section>
+
+    <section class="audit-card">
+        <h2>Audit Record History</h2>
+        <p class="subtitle">Review recorded examination security activities.</p>
+
+        <div id="audit-list">
+            <p class="empty-message">No audit records available yet.</p>
+        </div>
+    </section>
+
+    <section class="audit-card">
+        <h2>Integrity Verification</h2>
+        <p class="subtitle">Check whether stored audit records have changed.</p>
+
+        <button id="verify-button" type="button">
+            Verify Record Integrity
+        </button>
+
+        <div id="verification-result">
+            <p class="empty-message">Verification has not been performed yet.</p>
+        </div>
+    </section>
+
+    <footer>EXAM SECURITY DEMO • AUDIT TRAIL SYSTEM</footer>
+
+</div>
+
+<script src="tamper-audit.js"></script>
+</body>
+</html>

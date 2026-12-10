@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Access Control</title>
+    <link rel="stylesheet" href="access-control.css">
+</head>
+<body>
+
+<div class="access-container">
+
+    <header class="access-header">
+        <div>
+            <p class="eyebrow">SECURITY INTELLIGENCE</p>
+            <h1>Smart Access Control</h1>
+            <p>Manage user permissions and examination access.</p>
+        </div>
+        <a href="index.html" class="back-button">← Dashboard</a>
+    </header>
+
+    <section class="intro-card">
+        <h2>Identity & Permission Management</h2>
+        <p>Review user roles and their permitted examination activities.</p>
+        <span class="demo-label">SIMULATED DEMO ENVIRONMENT</span>
+    </section>
+
+    <section class="access-stats">
+        <div class="stat-card">
+            <p>Total Users</p>
+            <h2 id="total-users">0</h2>
+        </div>
+        <div class="stat-card">
+            <p>Authorized Users</p>
+            <h2 id="authorized-users">0</h2>
+        </div>
+        <div class="stat-card">
+            <p>Restricted Users</p>
+            <h2 id="restricted-users">0</h2>
+        </div>
+    </section>
+
+    <section class="access-card">
+        <h2>Add Demo User</h2>
+        <p class="subtitle">Create a sample user and assign a role.</p>
+
+        <form id="user-form">
+            <label for="user-name">Full Name</label>
+            <input type="text" id="user-name"
+                placeholder="Enter full name" required>
+
+            <label for="user-email">Email Address</label>
+            <input type="email" id="user-email"
+                placeholder="Enter email address" required>
+
+            <label for="user-role">User Role</label>
+            <select id="user-role" required>
+                <option value="Admin">Admin</option>
+                <option value="Trustee">Trustee</option>
+                <option value="Exam Centre">Exam Centre</option>
+            </select>
+
+            <button type="submit">+ Add User</button>
+        </form>
+    </section>
+
+    <section class="access-card">
+        <h2>User Access Directory</h2>
+        <p class="subtitle">Manage the access status of demo users.</p>
+
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>USER</th>
+                        <th>ROLE</th>
+                        <th>ACCESS STATUS</th>
+                        <th>ACTION</th>
+                    </tr>
+                </thead>
+                <tbody id="user-table">
+                    <tr>
+                        <td colspan="4">Loading users...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <footer>EXAM SECURITY DEMO • ACCESS MANAGEMENT</footer>
+
+</div>
+
+<script src="access-control.js"></script>
+</body>
+</html>
