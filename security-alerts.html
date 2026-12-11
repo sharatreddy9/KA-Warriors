@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency Security Alerts</title>
+    <link rel="stylesheet" href="security-alerts.css">
+</head>
+<body>
+
+<div class="alerts-container">
+
+    <header class="alerts-header">
+        <div>
+            <p class="eyebrow">EXAM SECURITY • RESPONSE CENTER</p>
+            <h1>Emergency Security Alerts</h1>
+            <p>Monitor and manage examination security incidents.</p>
+        </div>
+
+        <a href="index.html" class="back-button">← Dashboard</a>
+    </header>
+
+    <section class="intro-card">
+        <h2>Security Response Center</h2>
+        <p>Review suspicious activities and manage security alerts.</p>
+        <span class="demo-label">SIMULATED DEMO ENVIRONMENT</span>
+    </section>
+
+    <section class="alert-stats">
+        <div class="stat-card">
+            <p>Total Alerts</p>
+            <h2 id="total-alerts">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <p>Active Alerts</p>
+            <h2 id="active-alerts">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <p>Resolved Alerts</p>
+            <h2 id="resolved-alerts">0</h2>
+        </div>
+    </section>
+
+    <section class="alerts-card">
+        <h2>Generate Demo Security Alert</h2>
+        <p class="subtitle">
+            Create a sample incident to demonstrate the alert system.
+        </p>
+
+        <form id="alert-form">
+
+            <label for="alert-title">Alert Title</label>
+            <input type="text" id="alert-title"
+                placeholder="Enter alert title" required>
+
+            <label for="alert-category">Alert Category</label>
+            <select id="alert-category" required>
+                <option value="Unauthorized Access">Unauthorized Access</option>
+                <option value="Suspicious Paper Activity">Suspicious Paper Activity</option>
+                <option value="Unusual Login Attempts">Unusual Login Attempts</option>
+                <option value="Device Security">Device Security</option>
+            </select>
+
+            <label for="alert-severity">Severity Level</label>
+            <select id="alert-severity" required>
+                <option value="Critical">Critical</option>
+                <option value="High">High</option>
+                <option value="Medium">Medium</option>
+                <option value="Low">Low</option>
+            </select>
+
+            <label for="alert-description">Description</label>
+            <textarea id="alert-description"
+                placeholder="Describe the security incident..."
+                required></textarea>
+
+            <button type="submit">+ Generate Security Alert</button>
+
+        </form>
+    </section>
+
+    <section class="alerts-card">
+        <h2>Security Alert History</h2>
+        <p class="subtitle">
+            Review active and previously resolved incidents.
+        </p>
+
+        <div id="alerts-list">
+            <p class="empty-message">No security alerts available yet.</p>
+        </div>
+    </section>
+
+    <footer>EXAM SECURITY DEMO • EMERGENCY RESPONSE SYSTEM</footer>
+
+</div>
+
+<script src="security-alerts.js"></script>
+</body>
+</html>

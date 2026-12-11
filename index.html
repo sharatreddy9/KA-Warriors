@@ -1,0 +1,585 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#081321" />
+  <title>GHOST PAPER | Secure Examination Ecosystem</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<nav class="main-navigation">
+  <a href="index.html">Dashboard</a>
+  <a href="login.html">Login</a>
+  <a href="register.html">Register</a>
+</nav>
+
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="Ghost Paper home">
+        <span class="brand-mark">G</span>
+        <span>
+          <strong>GHOST PAPER</strong>
+          <small>SECURE EXAM ECOSYSTEM</small>
+        </span>
+      </a>
+
+      <div class="nav-label">WORKSPACE</div>
+      <nav class="navigation" aria-label="Main navigation">
+        <button class="nav-item active" data-page="overview"><span>▦</span> Overview</button>
+        <button class="nav-item" data-page="question-bank"><span>▤</span> Question Bank</button>
+        <button class="nav-item" data-page="paper-generator"><span>✦</span> Paper Generator</button>
+        <button class="nav-item" data-page="secure-papers"><span>▣</span> Secure Papers</button>
+        <button class="nav-item" data-page="trustee-approvals"><span>♧</span> Trustee Approvals</button>
+        <button class="nav-item" data-page="exam-centre"><span>⌂</span> Exam Centre</button>
+        <button class="nav-item" data-page="offline-access"><span>⌁</span> Offline Access</button>
+        <button class="nav-item" data-page="leak-investigation"><span>⌕</span> Leak Investigation</button>
+        <button class="nav-item" data-page="audit-trail"><span>☷</span> Audit Trail</button>
+        <button class="nav-item" data-page="ai-leak-risk"><span>🛡️</span> AI Leak Risk Detector</button>
+        <button class="nav-item" data-page="access-control"><span>🔐</span> Smart Access Control</button>
+        <button class="nav-item" data-page="emergency-alerts"><span>🚨</span> Emergency Security Alert</button>
+        <button class="nav-item" data-page="tamper-audit"><span>📜</span> Tamper-Evident Audit Trail</button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="status-card">
+          <span class="status-dot"></span>
+          <div>
+            <strong>DEMO ENVIRONMENT</strong>
+            <small>Frontend prototype</small>
+          </div>
+        </div>
+        
+
+<div class="user-profile-area">
+
+  <button type="button" class="user-profile" id="profile-toggle">
+
+    <div class="user-avatar" id="user-avatar">U</div>
+
+    <div class="user-details">
+      <h3 id="user-name">User</h3>
+      <p id="user-role">Exam Centre</p>
+    </div>
+
+    <span class="profile-menu">•••</span>
+
+  </button>
+
+  <div class="profile-dropdown" id="profile-dropdown" hidden>
+
+    <h3>User Account</h3>
+    <p class="profile-label">ACCOUNT DETAILS</p>
+
+    <p>Name: <span id="account-name"></span></p>
+    <p>User ID: <span id="account-id"></span></p>
+    <p>Role: <span id="account-role"></span></p>
+
+    <button type="button" id="logout-button">
+      ↪ Logout
+    </button>
+
+  </div>
+
+</div>
+
+
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div class="mobile-brand">
+          <span class="brand-mark">G</span>
+          <strong>GHOST PAPER</strong>
+        </div>
+        <div class="breadcrumbs">
+          VERTECHX 14.0 <span>/</span> ASTRA 2026
+          <span>/</span> <b id="crumb-current">OVERVIEW</b>
+        </div>
+        <div class="topbar-right">
+          <span class="secure-label">● SYSTEM PREVIEW</span>
+          <span class="top-avatar" id="top-user-avatar">U</span>
+        </div>
+      </header>
+
+      <section class="page-heading">
+        <div>
+          <p class="eyebrow">SECURE • RESILIENT • TRACEABLE</p>
+          <h1 id="page-title">Overview</h1>
+          <p class="page-subtitle" id="page-subtitle">
+            Monitor examination preparation, authorization and centre readiness.
+          </p>
+        </div>
+        <div class="date-chip">
+          <span>◷</span>
+          <span id="current-date"></span>
+        </div>
+      </section>
+
+      <!-- OVERVIEW -->
+      <section id="page-overview" class="page active">
+        <div class="welcome-panel">
+          <div>
+            <p class="eyebrow">COMMAND CENTRE</p>
+            <h2>Examination security at a glance.</h2>
+            <p>
+              Manage question pools, prepare examination papers and review
+              release readiness from one workspace.
+            </p>
+          </div>
+          <div class="welcome-art" aria-hidden="true">
+            <div class="orb orb-one"></div>
+            <div class="orb orb-two"></div>
+            <div class="shield">⌑</div>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card">
+            <div class="stat-top">
+              <span>QUESTION BANK</span>
+              <span class="stat-icon blue">▤</span>
+            </div>
+            <strong>3,000</strong>
+            <small>Questions available</small>
+            <div class="stat-foot">Across 10 topics</div>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-top">
+              <span>EXAM CENTRES</span>
+              <span class="stat-icon purple">⌂</span>
+            </div>
+            <strong>500</strong>
+            <small>Registered centres</small>
+            <div class="stat-foot">100 planned offline centres</div>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-top">
+              <span>PAPERS PREPARED</span>
+              <span class="stat-icon cyan">▣</span>
+            </div>
+            <strong id="stat-papers">02</strong>
+            <small>Demo paper records</small>
+            <div class="stat-foot">Preparation workspace</div>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-top">
+              <span>PENDING APPROVALS</span>
+              <span class="stat-icon amber">♧</span>
+            </div>
+            <strong id="stat-pending">02</strong>
+            <small>Awaiting 3-of-5 threshold</small>
+            <div class="stat-foot">Trustee workflow</div>
+          </article>
+        </div>
+
+        <div class="content-grid">
+          <article class="panel">
+            <div class="panel-heading">
+              <div>
+                <h3>Recent examination papers</h3>
+                <p>Latest paper preparation activity</p>
+              </div>
+              <button class="text-button" data-go="secure-papers">View all →</button>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>PAPER ID</th>
+                    <th>CENTRE</th>
+                    <th>STATUS</th>
+                    <th>APPROVALS</th>
+                  </tr>
+                </thead>
+                <tbody id="recent-papers"></tbody>
+              </table>
+            </div>
+          </article>
+
+          <article class="panel workflow-panel">
+            <div class="panel-heading">
+              <div>
+                <h3>Security workflow</h3>
+                <p>Core process overview</p>
+              </div>
+            </div>
+            <div class="workflow-list">
+              <div class="workflow-row">
+                <span class="workflow-number">01</span>
+                <div><b>Question bank</b><small>Approved question pool</small></div>
+                <span class="workflow-check">✓</span>
+              </div>
+              <div class="workflow-row">
+                <span class="workflow-number">02</span>
+                <div><b>Paper generation</b><small>Balanced paper assembly</small></div>
+                <span class="workflow-pending">○</span>
+              </div>
+              <div class="workflow-row">
+                <span class="workflow-number">03</span>
+                <div><b>Encryption & integrity</b><small>Protect stored paper</small></div>
+                <span class="workflow-pending">○</span>
+              </div>
+              <div class="workflow-row">
+                <span class="workflow-number">04</span>
+                <div><b>Trustee authorization</b><small>Minimum 3 of 5 approvals</small></div>
+                <span class="workflow-pending">○</span>
+              </div>
+              <div class="workflow-row">
+                <span class="workflow-number">05</span>
+                <div><b>Centre release</b><small>Controlled paper retrieval</small></div>
+                <span class="workflow-pending">○</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="notice">
+          <span>ⓘ</span>
+          <div>
+            <b>Prototype notice</b>
+            <p>
+              This is a frontend-only demonstration using sample data.
+              Authentication, encryption, database persistence and secure
+              release will be connected in the backend phase.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- QUESTION BANK -->
+      <section id="page-question-bank" class="page">
+        <div class="stats-grid compact-stats">
+          <article class="stat-card">
+            <div class="stat-top"><span>TOTAL QUESTIONS</span><span class="stat-icon blue">▤</span></div>
+            <strong id="question-count">30</strong>
+            <small>Demo question records</small>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span>TOPICS</span><span class="stat-icon purple">▦</span></div>
+            <strong>10</strong>
+            <small>9 questions per topic in a paper</small>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span>SETTERS</span><span class="stat-icon cyan">♙</span></div>
+            <strong>40</strong>
+            <small>75 questions each in full brief</small>
+          </article>
+        </div>
+
+        <article class="panel">
+          <div class="panel-heading">
+            <div>
+              <h3>Question repository</h3>
+              <p>Browse and manage examination questions</p>
+            </div>
+            <button class="primary-button" id="show-add-question">＋ Add question</button>
+          </div>
+
+          <div class="filters">
+            <input id="question-search" type="search" placeholder="Search question text or ID..." />
+            <select id="topic-filter"><option value="">All topics</option></select>
+            <select id="difficulty-filter">
+              <option value="">All difficulty levels</option>
+              <option>Easy</option>
+              <option>Medium</option>
+              <option>Hard</option>
+            </select>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>QUESTION ID</th>
+                  <th>QUESTION</th>
+                  <th>TOPIC</th>
+                  <th>DIFFICULTY</th>
+                  <th>SETTER</th>
+                </tr>
+              </thead>
+              <tbody id="question-rows"></tbody>
+            </table>
+          </div>
+        </article>
+
+        <div class="modal-backdrop" id="question-modal">
+          <form class="modal" id="question-form">
+            <div class="modal-heading">
+              <div>
+                <p class="eyebrow">QUESTION REPOSITORY</p>
+                <h3>Add a question</h3>
+              </div>
+              <button type="button" class="icon-button" data-close-modal>✕</button>
+            </div>
+
+            <label>
+              Question text
+              <textarea id="new-question-text" required placeholder="Enter an approved question..."></textarea>
+            </label>
+
+            <div class="form-row">
+              <label>Topic<select id="new-question-topic"></select></label>
+              <label>
+                Difficulty
+                <select id="new-question-difficulty">
+                  <option>Easy</option>
+                  <option>Medium</option>
+                  <option>Hard</option>
+                </select>
+              </label>
+            </div>
+
+            <label>Setter<select id="new-question-setter"></select></label>
+
+            <div class="modal-actions">
+              <button type="button" class="secondary-button" data-close-modal>Cancel</button>
+              <button class="primary-button" type="submit">Save question</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- PAPER GENERATOR -->
+      <section id="page-paper-generator" class="page">
+        <div class="two-column">
+          <article class="panel">
+            <div class="panel-heading">
+              <div>
+                <h3>Generate examination paper</h3>
+                <p>Configure a paper using the stated constraints</p>
+              </div>
+              <span class="tag tag-blue">PAPER BUILDER</span>
+            </div>
+
+            <form id="generate-form" class="stack-form">
+              <label>Examination name<input id="exam-name" value="VertechX Demo Assessment" required /></label>
+              <label>Examination centre<input id="paper-centre" value="CENTRE-001" required /></label>
+              <label>Scheduled release time<input id="paper-release" type="datetime-local" required /></label>
+              <label>
+                Difficulty profile
+                <select id="paper-difficulty">
+                  <option>Balanced</option>
+                  <option>Easy weighted</option>
+                  <option>Moderate</option>
+                  <option>Challenging</option>
+                </select>
+              </label>
+              <button class="primary-button" type="submit">✦ Generate demo paper</button>
+            </form>
+          </article>
+
+          <article class="panel">
+            <div class="panel-heading">
+              <div>
+                <h3>Generation constraints</h3>
+                <p>Rules from the problem statement</p>
+              </div>
+            </div>
+            <div class="rule-card"><strong>90</strong><span>Questions per paper</span></div>
+            <div class="rule-card"><strong>9</strong><span>Questions from each of 10 topics</span></div>
+            <div class="rule-card"><strong>6</strong><span>Maximum questions per setter</span></div>
+            <div class="notice">
+              <span>!</span>
+              <div>
+                <b>Fairness matters</b>
+                <p>The generator must validate topic distribution, setter limits and difficulty balance before accepting a paper.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <article class="panel result-panel" id="generation-result">
+          <div class="empty-state">
+            <span>✦</span>
+            <h3>No new paper generated</h3>
+            <p>Complete the form to create a sample paper record.</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- SECURE PAPERS -->
+      <section id="page-secure-papers" class="page">
+        <article class="panel">
+          <div class="panel-heading">
+            <div>
+              <h3>Secure paper registry</h3>
+              <p>Review paper assignments and preparation status</p>
+            </div>
+            <span class="tag tag-amber">DEMO DATA</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>PAPER ID</th><th>CENTRE</th><th>RELEASE</th><th>STATUS</th><th>APPROVALS</th>
+                </tr>
+              </thead>
+              <tbody id="all-papers"></tbody>
+            </table>
+          </div>
+        </article>
+        <div class="notice">
+          <span>ⓘ</span>
+          <div>
+            <b>Security integration pending</b>
+            <p>This frontend does not encrypt or store paper content. The backend phase will add AES-GCM encryption, integrity verification and secure key handling.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRUSTEE APPROVALS -->
+      <section id="page-trustee-approvals" class="page">
+        <article class="panel">
+          <div class="panel-heading">
+            <div>
+              <h3>Multi-trustee authorization</h3>
+              <p>At least 3 of 5 trustees must approve a paper</p>
+            </div>
+            <span class="tag tag-purple">3-OF-5 POLICY</span>
+          </div>
+          <label class="field-label">
+            Select examination paper
+            <select id="approval-paper"></select>
+          </label>
+          <div class="trustee-grid" id="trustee-grid"></div>
+          <div class="approval-summary">
+            <div><span>APPROVAL PROGRESS</span><strong id="approval-count">0 / 5</strong></div>
+            <div class="progress-track"><div id="approval-progress"></div></div>
+            <p id="approval-message">Three approvals are required to meet the threshold.</p>
+          </div>
+        </article>
+        <div class="notice">
+          <span>ⓘ</span>
+          <div>
+            <b>Prototype limitation</b>
+            <p>Trustee selection here is a UI simulation, not real identity verification or cryptographic threshold authorization.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXAM CENTRE -->
+      <section id="page-exam-centre" class="page">
+        <article class="panel">
+          <div class="panel-heading">
+            <div>
+              <h3>Examination centre portal</h3>
+              <p>Review papers assigned to a centre</p>
+            </div>
+            <span class="tag tag-blue">CENTRE VIEW</span>
+          </div>
+          <label class="field-label">Centre ID<input id="centre-search" value="CENTRE-001" /></label>
+          <button class="primary-button" id="check-centre">Find assigned papers</button>
+          <div id="centre-results" class="results-area">
+            <div class="empty-state">
+              <span>⌂</span>
+              <h3>Centre not checked</h3>
+              <p>Enter a centre ID and check its assigned paper records.</p>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- OFFLINE ACCESS -->
+      <section id="page-offline-access" class="page">
+        <div class="notice">
+          <span>ⓘ</span>
+          <div>
+            <b>Offline design principle</b>
+            <p>The compact authorization payload is not the question paper. The encrypted paper package must already be available locally at the centre.</p>
+          </div>
+        </div>
+        <article class="panel">
+          <div class="panel-heading">
+            <div>
+              <h3>Offline authorization preview</h3>
+              <p>Conceptual centre-side retrieval interface</p>
+            </div>
+            <span class="tag tag-cyan">200-BYTE LIMIT</span>
+          </div>
+          <form id="offline-form" class="stack-form narrow-form">
+            <label>Centre ID<input id="offline-centre" value="CENTRE-020" required /></label>
+            <label>Paper reference<input id="offline-paper" value="GP-2026-001" required /></label>
+            <button class="primary-button">Preview compact token</button>
+          </form>
+          <div id="offline-result" class="token-result hidden"></div>
+        </article>
+      </section>
+
+      <!-- LEAK INVESTIGATION -->
+      <section id="page-leak-investigation" class="page">
+        <article class="panel">
+          <div class="panel-heading">
+            <div>
+              <h3>Leak intelligence workspace</h3>
+              <p>Compare suspected leaked questions with generated paper records</p>
+            </div>
+            <span class="tag tag-amber">INVESTIGATION</span>
+          </div>
+          <label class="field-label">
+            Suspected question IDs
+            <input id="leak-ids" placeholder="Example: 1, 2, 3, 4" />
+          </label>
+          <button class="primary-button" id="run-investigation">⌕ Compare against paper records</button>
+          <div id="leak-results" class="results-area">
+            <div class="empty-state">
+              <span>⌕</span>
+              <h3>Investigation not started</h3>
+              <p>Enter sample question IDs to compare against the demo paper records.</p>
+            </div>
+          </div>
+        </article>
+        <div class="notice">
+          <span>!</span>
+          <div>
+            <b>Interpretation warning</b>
+            <p>A content match is an investigative lead, not proof of who leaked a paper or which person was responsible.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- AUDIT TRAIL -->
+      <section id="page-audit-trail" class="page">
+        <article class="panel">
+          <div class="panel-heading">
+            <div>
+              <h3>System activity</h3>
+              <p>Frontend demonstration events</p>
+            </div>
+            <span class="tag tag-blue">EVENT LOG</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>TIME</th><th>ACTOR</th><th>EVENT</th><th>REFERENCE</th></tr>
+              </thead>
+              <tbody id="audit-rows"></tbody>
+            </table>
+          </div>
+        </article>
+        <div class="notice">
+          <span>ⓘ</span>
+          <div>
+            <b>Audit integrity pending</b>
+            <p>These browser-side events are not persisted or cryptographically chained. The backend will provide a durable audit log.</p>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <span>GHOST PAPER © 2026</span>
+        <span>HACKATHON FRONTEND PROTOTYPE <i></i> SAMPLE DATA ONLY</span>
+      </footer>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
